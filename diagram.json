@@ -2,6 +2,7 @@
   "version": 1,
   "author": "tempreader",
   "editor": "wokwi",
+
   "parts": [
     {
       "type": "board-st-nucleo-c031c6",
@@ -11,5 +12,13 @@
       "attrs": {}
     }
   ],
-  "connections": []
+
+  "connections": [
+    [ "$serialMonitor:TX", "nucleo:PA3", "", [] ],
+    [ "$serialMonitor:RX", "nucleo:PA2", "", [] ]
+  ],
+
+  "serialMonitor": {
+    "display": "always"
+  }
 }

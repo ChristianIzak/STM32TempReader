@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/cizak/Documents/tempreader/build/Debug/cmake_install.cmake",
+		"C:/Users/cizak/Documents/tempreader/build/Debug/cmake/stm32cubemx/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
