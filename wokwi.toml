@@ -1,0 +1,4 @@
+[wokwi]
+version = 1
+firmware = "build/Debug/tempreader.elf"
+elf = "build/Debug/tempreader.elf"
